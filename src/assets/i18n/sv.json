@@ -1,0 +1,61 @@
+{
+    "NAV": {
+      "HOME": "Hem",
+      "SERVICES": "Tjänster",
+      "ABOUT": "Om Oss",
+      "CONTACT": "Kontakt"
+    },
+    "HERO": {
+      "LINE_1": "A COSTA",
+      "LINE_2": "BEAUTY",
+      "LINE_3": "En salong, två världar."
+    },
+    "FOOTER": {
+      "SLOGAN": "Framhäver din naturliga skönhet med omsorg och professionalism."
+    },
+    "BUTTONS": {
+      "SHOW_MORE": "Visa mer",
+      "SHOW_LESS": "Visa mindre"
+    },
+    "SERVICES": {
+      "TITLE": "TJÄNSTER",
+      "BRAZILIAN_KERATIN": {
+        "TITLE": "BRASILIANSK KERATIN",
+        "DESCRIPTION": "Vår keratinbehandling är utformad för dem som söker daglig praktiskhet utan att kompromissa med hårets hälsa. Vi använder en formaldehydfri formula som är mildare och säkrare, som rätar ut håret, minskar volym och frissighet och lämnar håret med otrolig glans och en slät effekt med naturlig rörelse. Behandlingen är lämplig för alla hårtyper."
+      },
+      "HAIR_EXTENSIONS": {
+        "TITLE": "HÅRFÖRLÄNGNINGAR",
+        "SUBTITLE": "Brasiliansk Teknik",
+        "DESCRIPTION": "Vår exklusiva hårförlängningsteknik är utvecklad för dig som vill ha långt, naturligt hår med fullständig komfort och säkerhet. Utan lim, tejp eller keratin är metoden lättare, bevarar hårbottens hälsa och skadar inte ditt naturliga hår.\n\nResultatet? En diskret, hållbar förlängning med perfekt fall – perfekt för dig som vill ha skönhet med frihet."
+      },
+      "ORGANIC_HAIR_BOTOX": {
+        "TITLE": "ORGANISK HÅRBOTOX",
+        "DESCRIPTION": "Organisk hårbotox är en intensiv behandling som vårdar, bygger upp och jämnar ut hårstråna utan aggressiva kemikalier. Den rätar inte ut håret permanent men ger en mer disciplinerad effekt med mindre friss, mer glans och mjukhet. Perfekt för alla hårtyper, även de mest känsliga eller kemiskt behandlade, återfuktar på djupet, återställer hårmassan och hjälper till att återställa hårets hälsa på ett skonsamt och säkert sätt."
+      },
+      "STYLING": {
+        "TITLE": "STYLING",
+        "DESCRIPTION": "Fönad styling: volym och rörelse med naturliga vågor. Slätt och polerat: den där spegelliknande effekten, med släta, frissfria hårstrån. Babyliss: definierade vågor eller lockar, från beach waves-stilen till en glamourös red carpet-look. Finish med diffusor: för att framhäva lockar och krulligt hår med definition och lätthet."
+      },
+      "CUSTOM_WIG": {
+        "TITLE": "SKRÄDDARSYDDA PERUKER",
+        "DESCRIPTION": "Skräddarsydda peruker tillverkade av 100 % brasilianskt hår — synonymt med kvalitet, naturlighet och sofistikering. Varje peruk tillverkas för hand med respekt för det önskade fallet, strukturen och stilen. Vi arbetar med utvalt, virgin-hår som garanterar ett lätt, bekvämt och extremt naturligt resultat. Oavsett om det gäller hårövergång, medicinsk behandling eller helt enkelt en förändring av utseendet med frihet och självförtroende, är våra peruker skräddarsydda för att framhäva din skönhet med elegans och diskretion. Du kan välja längd, klippning, färg och även hårets täthet. Hela processen utförs med känslighet, professionalism och uppmärksamhet på detaljer — för vi förstår att bakom varje peruk finns en historia som förtjänar respekt."
+      },
+      "EYEBROW_DESIGN": {
+        "TITLE": "ÖGONBRYNSDESIGN",
+        "DESCRIPTION": "Ögonbrynsdesign handlar om mer än hårborttagning: det är en tjänst som utförs med teknik, precision och respekt för din naturliga form. Vi analyserar ditt ansikte, proportioner och stil för att framhäva skönheten i din blick på ett lätt och sofistikerat sätt."
+      }
+    },
+    "ABOUT_US": {
+      "TITLE": "OM OSS",
+      "PARAGRAPH_1": "A Costa Beautyföddes från mötet mellan två vänner med en gemensam dröm: att skapa en salong med själ, lätthet och stor stil. Jag, Andressa, och Mônia förenade vår passion för skönhetsvärlden med önskan att erbjuda en nära, mänsklig och omtänksam service med en speciell brasiliansk touch. Här är varje detalj utformad för att få dig att må bra, känna dig vacker och som hemma. Välkommen till vår fristad vid skönhetens gräns!",
+      "PARAGRAPH_2": "Vi är en salong specialiserad på hårförlängningar och brasiliansk keratin, passionerade för att förvandla våra kunders självkänsla genom skönhet. Vårt engagemang är att erbjuda exklusiv service med vår brasilianska teknik och högkvalitativa hår- och produktval.",
+      "PARAGRAPH_3": "Varje kund är unik, därför arbetar vi med omsorg och professionalism för att säkerställa ett naturligt, säkert och hållbart resultat."
+    },
+    "ABOUT_COMPANY": {
+      "TITLE": "Om Vårt Företag",
+      "PARAGRAPH_1": "Vi är en salong specialiserad på hårförlängningar och brasiliansk keratin, passionerade över att stärka våra kunders självkänsla genom skönhet. Vårt engagemang är att erbjuda en exklusiv service, med vår brasilianska teknik och högkvalitativa hår och produkter.",
+      "PARAGRAPH_2": "Varje kund är unik, därför arbetar vi med omtanke och professionalism för att säkerställa ett naturligt, säkert och långvarigt resultat."
+    }
+    
+  }
+  

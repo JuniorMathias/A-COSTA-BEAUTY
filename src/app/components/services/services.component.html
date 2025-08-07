@@ -1,0 +1,51 @@
+
+<app-title title="SERVICES.TITLE"> </app-title>
+<div class="flex justify-content-center">
+  <div class="grid w-full md:w-10 lg:w-9 border-roundxl:w-8 justify-content-between">
+    <div *ngFor="let service of services" class="col-12 sm:col-6 lg:col-4">
+      <p-card
+        [ngClass]="{ 'expanded-card': service.showText }"
+        [style]="{ 'transition': 'all 0.3s ease' }"
+      >
+        <ng-template pTemplate="header">
+          <img
+          [src]="service.image"
+          alt="{{ service.textHeader }}"
+          class="card-image"
+        />        
+        </ng-template>
+    
+        <ng-template pTemplate="content">
+          <div class="flex flex-column justify-content-between min-h-16rem"
+          [ngClass]="{ 'text-area': !service.showText }">
+            <div>
+              <h3 class="text-center m-0">{{ service.textHeader | translate }}</h3>
+              <p *ngIf="service.textHeaderSub" class="text-center text-sm mt-1">
+                {{ service.textHeaderSub | translate }}
+              </p>
+            </div>
+            
+            <div *ngIf="service.showText">
+              <p class="text-center m-0">
+                {{ service.textSub | translate }}
+              </p>
+            </div>
+          </div>
+        </ng-template>
+    
+        <ng-template pTemplate="footer">
+          <div class="flex justify-content-center">
+            <button
+              pButton
+              type="button"
+              label="{{ service.showText ? ('BUTTONS.SHOW_LESS' | translate) : ('BUTTONS.SHOW_MORE' | translate) }}"
+              (click)="toggleText(service)"
+              class="p-button-text custom-button"
+            ></button>
+          </div>
+        </ng-template>
+      </p-card>
+    </div>
+    
+  </div>
+</div>

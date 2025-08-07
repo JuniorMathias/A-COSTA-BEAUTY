@@ -1,0 +1,33 @@
+
+<div class="flex justify-content-center">
+  <div 
+    class="w-full md:w-11 lg:w-10 xl:w-9 flex flex-column md:flex-row border-round shadow-3 text-white mb-4"
+    [ngStyle]="{
+      'background': 'linear-gradient(to right, #635041, #c8a07e)',
+      'min-height': '250px'
+    }"
+    *ngFor="let about of aboutUs"
+  >
+    <div 
+      class="flex align-items-center justify-content-center w-full md:w-4"
+    >
+      <img
+        [src]="about.image"
+        alt="Foto About Us"
+        class="w-full border-round"
+      />
+    </div>
+
+    <div 
+      class="flex flex-column justify-content-center pl-2 w-full md:w-8"
+    >
+    <span class="text-white text-4xl font-bold text-center" style="font-family: Georgia, serif;">ABOUT US</span>
+ 
+      <ng-container *ngFor="let paragraph of about.textSub">
+        <p class=" text-lg line-height-3">
+          {{ paragraph | translate }}
+        </p>
+      </ng-container>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,36 @@
+<div class="header-container flex justify-content-around align-items-center pt-8 pb-n8">
+
+  <button class="hamburger-btn md:hidden mb-3" (click)="toggleMobileMenu()">
+    &#9776; 
+  </button>
+  <a class="menu-link hamburger-btn" (click)="scrollToSection('hero'); closeMobileMenu()">{{ 'NAV.HOME' | translate }}</a>
+
+  <div class="nav-links hidden md:flex gap-4">
+    <a class="menu-link" (click)="scrollToSection('hero')">{{ 'NAV.HOME' | translate }}</a>
+    <a class="menu-link" (click)="scrollToSection('services')">{{ 'NAV.SERVICES' | translate }}</a>
+    <a class="menu-link" (click)="scrollToSection('about')">{{ 'NAV.ABOUT' | translate }}</a>
+    <a class="menu-link" (click)="scrollToSection('footer')">{{ 'NAV.CONTACT' | translate }}</a>
+  </div>
+
+  <div class="custom-dropdown">
+    <button class="dropdown-toggle" (click)="toggleDropdown()">
+      <img [src]="selectedLanguage.flag" [alt]="selectedLanguage.name" class="flag-image" />
+      <span class="languages-name">{{ selectedLanguage.name }}</span>
+      <span class="arrow">&#9662;</span>
+    </button>
+
+    <ul class="dropdown-menu" [class.show]="dropdownOpen">
+      <li *ngFor="let lang of languages" (click)="changeLanguage(lang)">
+        <img [src]="lang.flag" [alt]="lang.name" class="flag-image" />
+        <span>{{ lang.name }}</span>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<div class="mobile-menu md:hidden" *ngIf="mobileMenuOpen">
+  
+  <a class="menu-link" (click)="scrollToSection('services'); closeMobileMenu()">{{ 'NAV.SERVICES' | translate }}</a>
+  <a class="menu-link" (click)="scrollToSection('about'); closeMobileMenu()">{{ 'NAV.ABOUT' | translate }}</a>
+  <a class="menu-link" (click)="scrollToSection('footer'); closeMobileMenu()">{{ 'NAV.CONTACT' | translate }}</a>
+</div>

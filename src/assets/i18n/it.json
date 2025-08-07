@@ -1,0 +1,60 @@
+{
+    "NAV": {
+      "HOME": "Home",
+      "SERVICES": "Servizi",
+      "ABOUT": "Chi Siamo",
+      "CONTACT": "Contatto"
+    },
+    "HERO": {
+      "LINE_1": "A COSTA",
+      "LINE_2": "BEAUTY",
+      "LINE_3": "Un salone, due mondi."
+    },
+    "FOOTER": {
+      "SLOGAN": "Valorizziamo la tua bellezza naturale con cura e professionalità."
+    },
+    "BUTTONS": {
+      "SHOW_MORE": "Mostra di più",
+      "SHOW_LESS": "Mostra di meno"
+    },
+    "SERVICES": {
+      "TITLE": "SERVIZI",
+      "BRAZILIAN_KERATIN": {
+        "TITLE": "CHERATINA BRASILIANA",
+        "DESCRIPTION": "Il nostro trattamento alla cheratina è pensato per chi cerca praticità quotidiana senza compromettere la salute dei capelli. Utilizziamo una formula senza formaldeide, più delicata e sicura, che liscia i capelli, riduce il volume e il crespo, lasciando i capelli con una brillantezza incredibile e un effetto liscio con movimento naturale. Questo trattamento è adatto a tutti i tipi di capelli."
+      },
+      "HAIR_EXTENSIONS": {
+        "TITLE": "EXTENSION CAPILLARI",
+        "SUBTITLE": "Tecnica Brasiliana",
+        "DESCRIPTION": "La nostra tecnica esclusiva di extension è stata sviluppata per chi desidera capelli lunghi e naturali, con totale comfort e sicurezza. Senza l’uso di colla, nastro adesivo o cheratina, il metodo è più leggero, protegge la salute del cuoio capelluto e non danneggia i capelli naturali.\n\nIl risultato? Un allungamento discreto, duraturo e con una caduta perfetta – ideale per chi cerca bellezza con libertà."
+      },
+      "ORGANIC_HAIR_BOTOX": {
+        "TITLE": "BOTOX CAPILLARE ORGANICO",
+        "DESCRIPTION": "Il botox capillare organico è un trattamento intensivo che nutre, ricostruisce e allinea la fibra capillare senza sostanze chimiche aggressive. Non liscia i capelli in modo permanente, ma offre un effetto più disciplinato, con meno crespo, più brillantezza e morbidezza. Ideale per tutti i tipi di capelli, anche i più sensibili o trattati chimicamente, idrata in profondità, reintegra la massa capillare e aiuta a ripristinare la salute dei capelli in modo delicato e sicuro."
+      },
+      "STYLING": {
+        "TITLE": "STYLING",
+        "DESCRIPTION": "Piega modellata: volume e movimento con onde naturali. Liscio perfetto: quell’effetto specchio, con capelli lisci, ordinati e senza crespo. Babyliss: onde o ricci definiti, dallo stile beach waves fino al glamour del red carpet. Finish con diffusore: per esaltare ricci e capelli afro con definizione e leggerezza."
+      },
+      "CUSTOM_WIG": {
+        "TITLE": "PARRUCCHE SU MISURA",
+        "DESCRIPTION": "Parrucche su misura realizzate al 100% con capelli brasiliani — sinonimo di qualità, naturalezza e raffinatezza. Ogni parrucca è realizzata artigianalmente, rispettando la caduta, la texture e lo stile desiderato. Lavoriamo con capelli vergini selezionati, garantendo un risultato leggero, confortevole ed estremamente naturale. Che sia per chi è in transizione capillare, in trattamento medico o semplicemente desidera cambiare look con libertà e sicurezza, le nostre parrucche sono create su misura per esaltare la tua bellezza con eleganza e discrezione. Puoi scegliere la lunghezza, il taglio, il colore e persino la densità dei capelli. L’intero processo viene eseguito con sensibilità, professionalità e attenzione ai dettagli — perché sappiamo che dietro ogni parrucca c’è una storia che merita rispetto."
+      },
+      "EYEBROW_DESIGN": {
+        "TITLE": "DESIGN SOPRACCIGLIA",
+        "DESCRIPTION": "Il design delle sopracciglia va ben oltre la semplice depilazione: è un servizio realizzato con tecnica, precisione e rispetto per la forma naturale del tuo viso. Analizziamo il tuo volto, le proporzioni e lo stile per valorizzare la bellezza del tuo sguardo in modo leggero e sofisticato."
+      }
+    },
+    "ABOUT_US": {
+      "TITLE": "CHI SIAMO",
+      "PARAGRAPH_1": "A Costa Beauty è nata dall'incontro di due amiche con un sogno in comune: creare un salone con anima, leggerezza e molto stile. Io, Andressa, e Mônia abbiamo unito la nostra passione per il mondo della bellezza al desiderio di offrire un servizio vicino, umano e accogliente, con un tocco speciale brasiliano. Qui ogni dettaglio è pensato per farti sentire bene, bella e a casa. Benvenuta nel nostro rifugio ai confini della bellezza!",
+      "PARAGRAPH_2": "Siamo un salone specializzato in extension per capelli e cheratina brasiliana, appassionati di trasformare l'autostima delle nostre clienti attraverso la bellezza. Il nostro impegno è offrire un servizio esclusivo, utilizzando la nostra tecnica brasiliana con capelli e prodotti di alta qualità.",
+      "PARAGRAPH_3": "Ogni cliente è unica, per questo lavoriamo con cura e professionalità per garantire un risultato naturale, sicuro e duraturo."
+    },
+    "ABOUT_COMPANY": {
+      "TITLE": "Chi Siamo",
+      "PARAGRAPH_1": "Siamo un salone specializzato in Hair Extensions e Keratina Brasiliana, appassionati di trasformare l’autostima delle nostre clienti attraverso la bellezza. Il nostro impegno è offrire un servizio esclusivo, utilizzando la nostra tecnica brasiliana con capelli e prodotti di alta qualità.",
+      "PARAGRAPH_2": "Ogni cliente è unica, per questo lavoriamo con cura e professionalità per garantire un risultato naturale, sicuro e duraturo."
+    }
+}
+  

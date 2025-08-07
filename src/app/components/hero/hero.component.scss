@@ -1,0 +1,25 @@
+.hero-container {
+  background-color: #635041;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  
+  @media (min-width: 768px) {
+    flex-direction: row;
+    padding: 0 2rem;
+  }
+}
+
+.hero-title {
+  font-size: 5rem;
+  font-weight: 500;
+  font-family: 'Bebas Neue','Georgia', serif;
+}
+
+.hero-image {
+  max-width: 200px;
+  height: auto;
+}
+

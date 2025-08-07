@@ -1,0 +1,61 @@
+{
+    "NAV": {
+      "HOME": "Inicio",
+      "SERVICES": "Servicios",
+      "ABOUT": "Sobre Nosotros",
+      "CONTACT": "Contacto"
+    },
+    "HERO": {
+      "LINE_1": "A COSTA",
+      "LINE_2": "BEAUTY",
+      "LINE_3": "Un salón, dos mundos."
+    },
+    "FOOTER": {
+      "SLOGAN": "Realzando tu belleza natural con cuidado y profesionalismo."
+    },
+    "BUTTONS": {
+      "SHOW_MORE": "Ver Más",
+      "SHOW_LESS": "Ver Menos"
+    },
+    "SERVICES": {
+      "TITLE": "SERVICIOS",
+      "BRAZILIAN_KERATIN": {
+        "TITLE": "QUERATINA BRASILEÑA",
+        "DESCRIPTION": "Nuestro tratamiento de queratina está diseñado para quienes buscan practicidad diaria sin comprometer la salud del cabello. Usamos una fórmula libre de formaldehído, más suave y segura, que alisa el cabello, reduce el volumen y el frizz, dejando el pelo con un brillo increíble y un efecto liso con movimiento natural. Este tratamiento es adecuado para todo tipo de cabello."
+      },
+      "HAIR_EXTENSIONS": {
+        "TITLE": "EXTENSIONES DE CABELLO",
+        "SUBTITLE": "Técnica Brasileña",
+        "DESCRIPTION": "Nuestra técnica exclusiva de extensiones de cabello fue desarrollada para quienes desean un cabello largo y natural, con total comodidad y seguridad. Sin usar pegamento, cinta adhesiva o queratina, el método es más ligero, protege la salud del cuero cabelludo y no daña el cabello natural.\n\n¿El resultado? Una extensión discreta, duradera y con caída perfecta, ideal para quienes buscan belleza con libertad."
+      },
+      "ORGANIC_HAIR_BOTOX": {
+        "TITLE": "BOTOX ORGÁNICO CAPILAR",
+        "DESCRIPTION": "El botox capilar orgánico es un tratamiento intensivo que nutre, reconstruye y alinea las hebras del cabello sin químicos agresivos. No alisa el cabello de forma permanente, pero promueve un efecto más disciplinado, con menos frizz, más brillo y suavidad. Ideal para todo tipo de cabello, incluso los más sensibles o tratados químicamente, hidrata profundamente, repone la masa capilar y ayuda a restaurar la salud del cabello de manera suave y segura."
+      },
+      "STYLING": {
+        "TITLE": "PEINADO",
+        "DESCRIPTION": "Cepillado modelado: volumen y movimiento con ondas naturales. Liso pulido: ese efecto espejo, con el cabello alineado y sin frizz. Babyliss: ondas o rizos definidos, desde el estilo beach waves hasta el glamuroso red carpet. Finalización con difusor: para realzar rizos y cabellos rizados con definición y ligereza."
+      },
+      "CUSTOM_WIG": {
+        "TITLE": "PELUCAS A MEDIDA",
+        "DESCRIPTION": "Pelucas a medida elaboradas con 100% cabello brasileño — sinónimo de calidad, naturalidad y sofisticación. Cada peluca es confeccionada de forma artesanal, respetando la caída, textura y estilo deseados. Trabajamos con cabello virgen, seleccionado, garantizando un resultado ligero, cómodo y extremadamente natural. Ya sea para quienes están en transición capilar, en tratamiento de salud o simplemente buscan cambiar de look con libertad y confianza, nuestras pelucas se realizan a medida para realzar tu belleza con elegancia y discreción. Puedes elegir el largo, el corte, el color e incluso la densidad del cabello. Todo el proceso se lleva a cabo con sensibilidad, profesionalismo y atención al detalle — porque entendemos que detrás de cada peluca hay una historia que merece ser respetada."
+      },
+      "EYEBROW_DESIGN": {
+        "TITLE": "DISEÑO DE CEJAS",
+        "DESCRIPTION": "El diseño de cejas va mucho más allá de la depilación: es un servicio realizado con técnica, precisión y respeto a tu forma natural. Analizamos tu rostro, proporciones y estilo para realzar la belleza de tu mirada de forma ligera y sofisticada."
+      }
+    },
+    "ABOUT_US": {
+      "TITLE": "SOBRE NOSOTROS",
+      "PARAGRAPH_1": "A Costa Beauty nació del encuentro de dos amigas con un sueño en común: crear un salón con alma, ligereza y mucho estilo. Yo, Andressa, y Mônia unimos nuestra pasión por el mundo de la belleza con el deseo de ofrecer un servicio cercano, humano y acogedor, con un toque brasileño especial. Aquí, cada detalle está pensado para que te sientas bien, hermosa y en casa. ¡Bienvenida a nuestro refugio al borde de la belleza!",
+      "PARAGRAPH_2": "Somos un salón especializado en Extensiones de Cabello y Keratina Brasileña, apasionados por transformar la autoestima de nuestras clientas a través de la belleza. Nuestro compromiso es ofrecer un servicio exclusivo, utilizando nuestra técnica brasileña con cabellos y productos de alta calidad.",
+      "PARAGRAPH_3": "Cada clienta es única, por eso trabajamos con cuidado y profesionalismo para garantizar un resultado natural, seguro y duradero."
+    },
+    "ABOUT_COMPANY": {
+      "TITLE": "Sobre Nuestra Empresa",
+      "PARAGRAPH_1": "Somos un salón especializado en extensiones de cabello y keratina brasileña, apasionados por transformar la autoestima de nuestras clientas a través de la belleza. Nuestro compromiso es ofrecer una atención exclusiva, utilizando nuestra técnica brasileña con cabello y productos de alta calidad.",
+      "PARAGRAPH_2": "Cada clienta es única, por eso trabajamos con cariño y profesionalismo para garantizar un resultado natural, seguro y duradero."
+    }
+    
+  }
+  

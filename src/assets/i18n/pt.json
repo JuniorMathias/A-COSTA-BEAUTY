@@ -1,0 +1,60 @@
+{
+  "NAV": {
+    "HOME": "Início",
+    "SERVICES": "Serviços",
+    "ABOUT": "Sobre Nós",
+    "CONTACT": "Contato"
+  },
+  "HERO": {
+    "LINE_1": "A COSTA",
+    "LINE_2": "BEAUTY",
+    "LINE_3": "Um salão, dois mundos."
+  },
+  "FOOTER": {
+    "SLOGAN": "Realçando sua beleza natural com cuidado e profissionalismo."
+  },
+  "BUTTONS": {
+    "SHOW_MORE": "Ver Mais",
+    "SHOW_LESS": "Ver Menos"
+  },
+  "SERVICES": {
+    "TITLE": "SERVIÇOS",
+    "BRAZILIAN_KERATIN": {
+      "TITLE": "ESCOVA PROGRESSIVA BRASILEIRA",
+      "DESCRIPTION": "Nosso tratamento de queratina foi desenvolvido para quem busca praticidade no dia a dia sem abrir mão da saúde capilar. Usamos uma fórmula livre de formol, mais suave e segura, que alisa os fios, reduz o volume e o frizz, deixando o cabelo com brilho incrível e efeito liso com movimento natural. Este tratamento é indicado para todos os tipos de cabelo."
+    },
+    "HAIR_EXTENSIONS": {
+      "TITLE": "MEGAHAIR",
+      "SUBTITLE": "Técnica Brasileira",
+      "DESCRIPTION": "Nossa técnica exclusiva de mega hair foi desenvolvida para quem deseja fios longos e naturais, com total conforto e segurança. Sem uso de cola, fita adesiva ou queratina, o método é mais leve, preserva a saúde do couro cabeludo e não danifica os fios naturais.\n\nO resultado? Um alongamento discreto, duradouro e com caimento perfeito – ideal para quem busca beleza com liberdade."
+    },
+    "ORGANIC_HAIR_BOTOX": {
+      "TITLE": "BOTOX ORGÂNICO",
+      "DESCRIPTION": "O botox capilar orgânico é um tratamento intensivo que nutre, reconstrói e alinha os fios sem químicos agressivos. Não alisa o cabelo de forma permanente, mas promove um efeito mais disciplinado, com menos frizz, mais brilho e maciez. Ideal para todos os tipos de cabelo, inclusive os mais sensíveis ou quimicamente tratados, hidrata profundamente, repõe massa capilar e ajuda a restaurar a saúde dos fios de forma delicada e segura."
+    },
+    "STYLING": {
+      "TITLE": "FINALIZAÇÃO",
+      "DESCRIPTION": "Escova modelada: volume e movimento com ondas naturais. Liso polido: aquele efeito espelhado, com fios alinhados e sem frizz.  Babyliss: ondas ou cachos definidos, desde o estilo beach waves até o glamouroso red carpet. Finalização com difusor: para realçar os cachos e crespos com definição e leveza"
+    },    
+    "CUSTOM_WIG": {
+      "TITLE": "PERUCAS SOB MEDIDA",
+      "DESCRIPTION": "Perucas sob medida feitas com 100% cabelo brasileiro — sinônimo de qualidade, naturalidade e sofisticação. Cada peruca é confeccionada artesanalmente, respeitando caimento, textura e estilo desejados. Trabalhamos com cabelos virgens, selecionados, garantindo resultado leve, confortável e extremamente natural. Seja para quem está em transição capilar, em tratamento de saúde ou apenas buscando mudar o visual com liberdade e confiança, nossas perucas são feitas sob medida para realçar sua beleza com elegância e discrição. Você pode escolher o comprimento, corte, cor e até a densidade dos fios. Todo o processo é realizado com sensibilidade, profissionalismo e atenção aos detalhes — pois entendemos que, por trás de cada peruca, há uma história que merece ser respeitada."
+    },
+    "EYEBROW_DESIGN": {
+      "TITLE": "DESIGN DE SOBRANCELHAS",
+      "DESCRIPTION": "O design de sobrancelhas vai muito além da depilação: é um serviço realizado com técnica, precisão e respeito ao seu formato natural. Analisamos seu rosto, proporções e estilo para valorizar a beleza do seu olhar de forma leve e sofisticada."
+    }
+  },
+  "ABOUT_US": {
+    "TITLE": "SOBRE NÓS",
+    "PARAGRAPH_1": "A Costa Beauty nasceu do encontro de duas amigas com um sonho em comum: criar um salão com alma, leveza e muito estilo. Eu, Andressa, e Mônia unimos nossa paixão pelo mundo da beleza ao desejo de oferecer um atendimento próximo, humano e acolhedor, com um toque especial brasileiro. Aqui, cada detalhe é pensado para fazer você se sentir bem, bonita e em casa. Seja bem-vinda ao nosso refúgio à beira da beleza!",
+    "PARAGRAPH_2": "Somos um salão especializado em Alongamento Capilar e Queratina Brasileira, apaixonados por transformar a autoestima das nossas clientes por meio da beleza. Nosso compromisso é oferecer um atendimento exclusivo, utilizando nossa técnica brasileira com cabelos e produtos de alta qualidade.",
+    "PARAGRAPH_3": "Cada cliente é única, por isso trabalhamos com cuidado e profissionalismo para garantir um resultado natural, seguro e duradouro."
+  },
+  "ABOUT_COMPANY": {
+    "TITLE": "SOBRE NOSSA EMPRESA",
+    "PARAGRAPH_1": "Somos um salão especializado em Hair Extensions e Queratina Brasileira, apaixonados por transformar a autoestima de nossas clientes através da beleza. Nosso compromisso é oferecer um atendimento exclusivo, utilizando nossa técnica brasileira com  cabelos e produtos  de alta qualidade.",
+    "PARAGRAPH_2": "Cada cliente é única, por isso trabalhamos com carinho e profissionalismo para garantir um resultado natural, seguro e duradouro."
+  }
+  
+}

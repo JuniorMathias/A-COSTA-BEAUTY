@@ -1,0 +1,60 @@
+{
+    "NAV": {
+      "HOME": "Accueil",
+      "SERVICES": "Services",
+      "ABOUT": "À Propos",
+      "CONTACT": "Contact"
+    },
+    "HERO": {
+      "LINE_1": "A COSTA",
+      "LINE_2": "BEAUTY",
+      "LINE_3": "Un salon, deux univers."
+    },
+    "FOOTER": {
+      "SLOGAN": "Sublimer votre beauté naturelle avec soin et professionnalisme."
+    },
+    "BUTTONS": {
+      "SHOW_MORE": "Voir Plus",
+      "SHOW_LESS": "Voir Moins"
+    },
+    "SERVICES": {
+      "TITLE": "SERVICES",
+      "BRAZILIAN_KERATIN": {
+        "TITLE": "LISSAGE BRÉSILIEN",
+        "DESCRIPTION": "Notre traitement à la kératine est conçu pour celles et ceux qui recherchent la praticité au quotidien sans compromettre la santé des cheveux. Nous utilisons une formule sans formaldéhyde, plus douce et plus sûre, qui lisse les cheveux, réduit le volume et les frisottis, laissant la chevelure brillante et lisse tout en conservant un mouvement naturel. Ce traitement convient à tous les types de cheveux."
+      },
+      "HAIR_EXTENSIONS": {
+        "TITLE": "EXTENSIONS CAPILLAIRES",
+        "SUBTITLE": "Technique Brésilienne",
+        "DESCRIPTION": "Notre technique exclusive d’extension capillaire a été développée pour celles et ceux qui souhaitent une chevelure longue et naturelle, avec un confort et une sécurité absolus. Sans colle, bande adhésive ni kératine, la méthode est plus légère, préserve la santé du cuir chevelu et ne nuit pas aux cheveux naturels.\n\nLe résultat ? Un allongement discret, durable et au tombé parfait – idéal pour celles et ceux qui recherchent la beauté en toute liberté."
+      },
+      "ORGANIC_HAIR_BOTOX": {
+        "TITLE": "BOTOX CAPILLAIRE ORGANIQUE",
+        "DESCRIPTION": "Le botox capillaire organique est un soin intensif qui nourrit, reconstruit et aligne les fibres capillaires sans produits chimiques agressifs. Il ne lisse pas les cheveux de façon permanente, mais procure un effet plus discipliné, avec moins de frisottis, plus de brillance et de douceur. Idéal pour tous les types de cheveux, même les plus sensibles ou traités chimiquement, il hydrate en profondeur, redonne de la masse capillaire et aide à restaurer la santé des cheveux de manière douce et sûre."
+      },
+      "STYLING": {
+        "TITLE": "COIFFAGE",
+        "DESCRIPTION": "Brushing stylé : volume et mouvement avec des ondulations naturelles. Lissage parfait : cet effet miroir, avec des cheveux lisses, alignés et sans frisottis. Babyliss : ondulations ou boucles définies, du style beach waves au glamour du tapis rouge. Finition au diffuseur : pour sublimer les boucles et cheveux crépus avec définition et légèreté."
+      },
+      "CUSTOM_WIG": {
+        "TITLE": "PERRUQUES SUR MESURE",
+        "DESCRIPTION": "Perruques sur mesure réalisées à 100 % avec des cheveux brésiliens — synonyme de qualité, de naturel et de sophistication. Chaque perruque est confectionnée à la main, respectant la chute, la texture et le style souhaités. Nous travaillons avec des cheveux vierges soigneusement sélectionnés, garantissant un résultat léger, confortable et extrêmement naturel. Que ce soit pour une transition capillaire, un traitement médical ou simplement pour changer de look en toute liberté et confiance, nos perruques sont conçues sur mesure pour sublimer votre beauté avec élégance et discrétion. Vous pouvez choisir la longueur, la coupe, la couleur et même la densité des cheveux. L’ensemble du processus est réalisé avec sensibilité, professionnalisme et souci du détail — car nous comprenons que derrière chaque perruque se cache une histoire qui mérite d’être respectée."
+      },
+      "EYEBROW_DESIGN": {
+        "TITLE": "DESIGN DES SOURCILS",
+        "DESCRIPTION": "Le design des sourcils va bien au-delà de l’épilation : c’est un service réalisé avec technique, précision et respect de votre forme naturelle. Nous analysons votre visage, ses proportions et votre style afin de sublimer la beauté de votre regard de manière légère et sophistiquée."
+      }
+    },
+    "ABOUT_US": {
+      "TITLE": "À PROPOS DE NOUS",
+      "PARAGRAPH_1": "A Costa Beauty est née de la rencontre de deux amies avec un rêve commun : créer un salon avec âme, légèreté et beaucoup de style. Moi, Andressa, et Mônia, avons uni notre passion pour le monde de la beauté au désir d'offrir un service proche, humain et chaleureux, avec une touche brésilienne spéciale. Ici, chaque détail est pensé pour que vous vous sentiez bien, belle et chez vous. Bienvenue dans notre refuge au bord de la beauté !",
+      "PARAGRAPH_2": "Nous sommes un salon spécialisé dans les extensions de cheveux et la kératine brésilienne, passionnés par la transformation de l'estime de soi de nos clientes grâce à la beauté. Notre engagement est d'offrir un service exclusif, utilisant notre technique brésilienne avec des cheveux et des produits de haute qualité.",
+      "PARAGRAPH_3": "Chaque cliente est unique, c'est pourquoi nous travaillons avec soin et professionnalisme pour garantir un résultat naturel, sûr et durable."
+    }    ,
+    "ABOUT_COMPANY": {
+    "TITLE": "À Propos de Notre Entreprise",
+      "PARAGRAPH_1": "Nous sommes un salon spécialisé dans les extensions de cheveux et le lissage brésilien, passionnés par la transformation de l’estime de soi de nos clientes grâce à la beauté. Notre engagement est d’offrir un service exclusif en utilisant notre technique brésilienne avec des cheveux et des produits de haute qualité.",
+      "PARAGRAPH_2": "Chaque cliente est unique, c’est pourquoi nous travaillons avec soin et professionnalisme pour garantir un résultat naturel, sûr et durable."
+    }
+  }
+  

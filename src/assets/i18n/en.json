@@ -1,0 +1,60 @@
+{
+  "NAV": {
+    "HOME": "Home",
+    "SERVICES": "Services",
+    "ABOUT": "About Us",
+    "CONTACT": "Contact"
+  },
+  "HERO": {
+    "LINE_1": "A COSTA",
+    "LINE_2": "BEAUTY",
+    "LINE_3": "One salon, two worlds."
+  },
+  "FOOTER": {
+    "SLOGAN": "Enhancing your natural beauty with care and professionalism."
+  },
+  "BUTTONS": {
+    "SHOW_MORE": "Show More",
+    "SHOW_LESS": "Show Less"
+  },
+  "SERVICES": {
+    "TITLE": "SERVICES",
+    "BRAZILIAN_KERATIN": {
+      "TITLE": "BRAZILIAN KERATIN",
+      "DESCRIPTION": "Our Keratin treatment was designed for those who seek daily practicality without compromising hair health. We use a formaldehyde-free formula, which is gentler and safer, straightening hair, reducing volume and frizz, and leaving strands with incredible shine and a smooth effect with natural movement. This treatment is suitable for all hair types."
+    },
+    "HAIR_EXTENSIONS": {
+      "TITLE": "HAIR EXTENSIONS",
+      "SUBTITLE": "Brazilian Technique",
+      "DESCRIPTION": "Our exclusive hair extension technique was developed for those who want long, natural hair with total comfort and safety. Without glue, tape, or keratin, this method is lighter, protects the scalp's health, and does not damage your natural hair.\n\nThe result? A discreet, long-lasting extension with a perfect fall – ideal for those who seek beauty with freedom."
+    },
+    "ORGANIC_HAIR_BOTOX": {
+      "TITLE": "ORGANIC HAIR BOTOX",
+      "DESCRIPTION": "Organic hair botox is an intensive treatment that nourishes, reconstructs, and aligns hair strands without aggressive chemicals. It doesn't permanently straighten hair but promotes a more disciplined effect, with less frizz, more shine, and softness. Ideal for all hair types, including the most sensitive or chemically treated, it deeply hydrates, replenishes hair mass, and helps restore hair health in a gentle and safe way."
+    },
+    "STYLING": {
+      "TITLE": "STYLING",
+      "DESCRIPTION": "Styled blowout: volume and movement with natural waves. Sleek straight: that mirror-like effect, with smooth, frizz-free hair. Babyliss: defined waves or curls, from beach waves style to glamorous red carpet looks. Diffuser finish: to enhance curls and coils with definition and lightness."
+    },
+    "CUSTOM_WIG": {
+      "TITLE": "CUSTOM WIG",
+      "DESCRIPTION": "Custom wigs made with 100% Brazilian hair — synonymous with quality, naturalness, and sophistication. Each wig is handcrafted, respecting the desired drape, texture, and style. We work with selected, virgin hair, guaranteeing a light, comfortable, and extremely natural result. Whether for those transitioning hair, undergoing health treatment, or simply seeking a change of look with freedom and confidence, our wigs are tailor-made to enhance your beauty with elegance and discretion. You can choose the length, cut, color, and even the density of the strands. The entire process is carried out with sensitivity, professionalism, and attention to detail — because we understand that behind every wig there is a story that deserves to be respected."
+    },
+    "EYEBROW_DESIGN": {
+      "TITLE": "EYEBROW DESIGN",
+      "DESCRIPTION": "Eyebrow design goes far beyond hair removal: it is a service performed with technique, precision, and respect for your natural shape. We analyze your face, proportions, and style to enhance the beauty of your eyes in a light and sophisticated way."
+    }
+  },
+  "ABOUT_US": {
+    "TITLE": "ABOUT US",
+    "PARAGRAPH_1": "A Costa Beauty was born from the encounter of two friends with a common dream: to create a salon with soul, lightness, and great style. I, Andressa, and Mônia united our passion for the world of beauty with the desire to offer close, human, and caring service, with a special Brazilian touch. Here, every detail is designed to make you feel good, beautiful, and at home. Welcome to our haven on the edge of beauty!",
+    "PARAGRAPH_2": "We are a salon specializing in Hair Extensions and Brazilian Keratin, passionate about transforming our clients' self-esteem through beauty. Our commitment is to offer exclusive service, using our Brazilian technique with high-quality hair and products.",
+    "PARAGRAPH_3": "Every client is unique, which is why we work with care and professionalism to ensure a natural, safe, and long-lasting result."
+  },
+  "ABOUT_COMPANY": {
+    "TITLE": "About Our Company",
+    "PARAGRAPH_1": "We are a salon specialized in Hair Extensions and Brazilian Keratin, passionate about boosting our clients’ self-esteem through beauty. Our commitment is to offer exclusive service, using our Brazilian technique with high-quality hair and products.",
+    "PARAGRAPH_2": "Every client is unique, which is why we work with care and professionalism to ensure a natural, safe, and long-lasting result."
+  }
+  
+}

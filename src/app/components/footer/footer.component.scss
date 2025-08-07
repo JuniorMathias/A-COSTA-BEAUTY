@@ -1,0 +1,61 @@
+.footer-container {
+    background: linear-gradient(45deg, #dfb28c, #635041);
+    color: #fff;
+    padding: 2rem 1rem;
+    text-align: center;
+  
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      align-items: center;
+  
+      @media (min-width: 768px) {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+  
+    .social-icons {
+      display: flex;
+      gap: 1rem;
+  
+      a {
+        font-size: 2rem;
+        color: #fff;
+        transition: color 0.3s ease;
+  
+        &:hover {
+          color: #ffd9b3;
+        }
+      }
+    }
+  
+    .footer-email {
+      p {
+        margin: 0;
+        font-size: 1rem;
+  
+        a {
+          color: #fff;
+          text-decoration: underline;
+  
+          &:hover {
+            color: #ffd9b3;
+          }
+        }
+      }
+    }
+  
+    .footer-slogan {
+      p {
+        margin: 0;
+        font-style: italic;
+        font-size: 1.1rem;
+      }
+    }
+  }
+  
